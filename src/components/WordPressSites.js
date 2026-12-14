@@ -6,7 +6,7 @@ const WordPressSites = () => {
   const [showAll, setShowAll] = useState(false);
 
   return (
-    <section id="wordpress-sites" className="section-container bg-white">
+    <section id="wordpress-sites" className="section-container bg-gray-50">
       <h2 className="section-title text-gray-900">
         WordPress <span className="text-blue-500">Portfolio</span>
       </h2>

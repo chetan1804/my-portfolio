@@ -273,7 +273,7 @@ Update meta tags:
   <title>Chetan Shinde - Senior Software Engineer | React.js Developer</title>
   <meta
     name="description"
-    content="Senior Software Engineer with 10+ years experience in React.js, WordPress, and Full Stack Development. Based in Pune, India." />
+    content="Senior Software Engineer with 11 years experience in React.js, WordPress, and Full Stack Development. Based in Pune, India." />
   <meta
     name="keywords"
     content="React Developer, WordPress Developer, Full Stack Engineer, Software Engineer" />

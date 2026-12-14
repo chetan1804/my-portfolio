@@ -58,16 +58,31 @@ const FeaturedProject = ({ project }) => (
             {project.description}
           </p>
         </div>
-        {project.repository && (
-          <a
-            href={project.repository}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex flex-shrink-0 items-center justify-center gap-2 rounded-lg border border-white/30 bg-white/10 px-4 py-2.5 font-semibold hover:bg-white hover:text-blue-950 transition-colors"
-          >
-            View source
-            <span aria-hidden="true">↗</span>
-          </a>
+        {(project.liveUrl || project.repository) && (
+          <div className="flex flex-shrink-0 flex-wrap gap-3">
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-4 py-2.5 font-semibold text-blue-950 hover:bg-blue-100 transition-colors"
+              >
+                Visit live site
+                <span aria-hidden="true">↗</span>
+              </a>
+            )}
+            {project.repository && (
+              <a
+                href={project.repository}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/30 bg-white/10 px-4 py-2.5 font-semibold hover:bg-white hover:text-blue-950 transition-colors"
+              >
+                View source
+                <span aria-hidden="true">↗</span>
+              </a>
+            )}
+          </div>
         )}
       </div>
 
@@ -183,7 +198,7 @@ const Projects = () => {
       : projects.filter((project) => project.category === activeFilter);
 
   return (
-    <section id="projects" className="section-container bg-gray-50">
+    <section id="projects" className="section-container bg-white">
       <h2 className="section-title text-gray-900">
         Featured <span className="text-primary">Projects</span>
       </h2>

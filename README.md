@@ -10,7 +10,7 @@ Visit the live portfolio: [https://chetan1804.github.io/my-portfolio/](https://c
 
 ## 👨‍💻 About Me
 
-Senior Software Engineer with 10+ years of experience specializing in:
+Senior Software Engineer with 11 years of experience specializing in:
 
 - **React.js Development** (4 years)
 - **WordPress Development** (6 years)

@@ -6,6 +6,7 @@ import About from "./components/About";
 import Skills from "./components/Skills";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
+import OpenSource from "./components/OpenSource";
 import WordPressSites from "./components/WordPressSites";
 import Education from "./components/Education";
 import Contact from "./components/Contact";
@@ -21,6 +22,7 @@ function App() {
         <About />
         <Skills />
         <Experience />
+        <OpenSource />
         <Projects />
         <WordPressSites />
         <Education />
