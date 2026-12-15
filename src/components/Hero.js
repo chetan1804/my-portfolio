@@ -61,6 +61,14 @@ const Hero = () => {
             >
               LinkedIn
             </a>
+            <a
+              href={personalInfo.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary"
+            >
+              GitHub
+            </a>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto text-gray-600">
